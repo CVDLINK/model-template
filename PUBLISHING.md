@@ -22,8 +22,8 @@ release it is not.
 
 - [ ] On the [template's GitHub page](https://github.com/CVDLINK/model-template), click the green
       **Use this template** button (top right) → *Create a new repository*.
-- [ ] Choose the owner, name and visibility. Either visibility works for now, but Zenodo can only
-      archive **public** repos, so it has to be public before stage 4.
+- [ ] Choose **CVDLINK** as the owner, then a name and visibility. Either visibility works for
+      now, but Zenodo can only archive **public** repos, so it has to be public before stage 4.
 
 ### 1 · In this repo (GitHub)
 
@@ -76,8 +76,7 @@ In short:
       [Zenodo GitHub settings page](https://zenodo.org/account/settings/github/), click the repo
       name to see each release's status. If it failed, the error is shown there.
 - [ ] Check the **Zenodo record**: metadata complete (title, authors, keywords, license).
-- [ ] The record joins the **`cvdlink`** community only after a community curator accepts its
-      inclusion request — until then it is published, with a DOI, but not listed there.
+- [ ] Submit it to the community: **Communities → Submit to community → CVDLINK Project**.
 - [ ] Optionally upload the **AI Card** HTML as a file on the record too, so people can read it
       without downloading the archive.
 - [ ] Add the **DOI** to `README.md` under *How to cite*, along with the AIMe link — plus the
